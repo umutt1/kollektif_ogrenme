@@ -1,0 +1,24 @@
+{
+  "model": "Qwen/Qwen2.5-1.5B-Instruct",
+  "revision": "989aa7980e4cf806f80c7fef2b1adb7bc71aa306",
+  "gpu": "NVIDIA L4",
+  "dtype": "torch.bfloat16",
+  "torch": "2.14.1+cu130",
+  "peft": "0.17.1",
+  "transformers": "4.57.3",
+  "data": "9247b7cd7649832082e55a2c50f1c047b6a88f6c58e58705a7874b0f01a6f36f",
+  "input_zip": "dcc7bfd41ee33c92f65799ef04adfc0ffdc8402f5fdcc1419b2208fff7c70356",
+  "rates": {
+    "programming_syntax": "lr_2e-4",
+    "software_principles": "lr_5e-5"
+  },
+  "epoch": 2,
+  "batch": 8,
+  "seed": 42,
+  "validation": "IP71 saved predictions",
+  "test_used": false,
+  "status": "SUCCESS",
+  "seconds_scoring": 223.06671697200005,
+  "peak_GiB": 3.3284411430358887,
+  "max_validation_changes": 0
+}

@@ -1,0 +1,20 @@
+{
+  "gpu": "NVIDIA L4",
+  "torch": "2.14.1+cu130",
+  "transformers": "4.57.3",
+  "peft": "0.17.1",
+  "seed": 42,
+  "source": "f7c1221269df3609eb5c3023770126839e24e608",
+  "models": {
+    "Qwen/Qwen2.5-0.5B-Instruct": "7ae557604adf67be50417f59c2c2f167def9a775",
+    "Qwen/Qwen2.5-1.5B-Instruct": "989aa7980e4cf806f80c7fef2b1adb7bc71aa306"
+  },
+  "lr": 0.0001,
+  "micro": 2,
+  "effective_batch": 8,
+  "epoch": 1,
+  "rank": 16,
+  "alpha": 32,
+  "max_length": 512,
+  "eval_batch": 8
+}

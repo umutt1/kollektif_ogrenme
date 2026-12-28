@@ -1,0 +1,7 @@
+alan,kaynak,lr,temel,epoch1,epoch2,epoch3,secilen_epoch,uzman,fark_ip7,genel_model,fark_genel,D_soru,D_dogru,D_secim,gecersiz
+programming_syntax,IP7,0.0001,54,53,55,55,2,55,0,57,-2,17,2,4,0
+programming_syntax,lr_5e-5,5e-05,54,56,53,50,1,56,1,57,-1,17,6,10,0
+programming_syntax,lr_2e-4,0.0002,54,53,57,57,2,57,2,57,0,17,3,4,0
+software_principles,IP7,0.0001,53,61,63,58,2,63,0,66,-3,23,16,20,0
+software_principles,lr_5e-5,5e-05,53,61,65,64,2,65,2,66,-1,23,15,18,0
+software_principles,lr_2e-4,0.0002,53,57,55,57,1,57,-6,66,-9,23,15,18,0

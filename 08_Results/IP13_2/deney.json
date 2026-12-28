@@ -1,0 +1,39 @@
+{
+  "model": "Qwen/Qwen2.5-1.5B-Instruct",
+  "revision": "989aa7980e4cf806f80c7fef2b1adb7bc71aa306",
+  "sft_lr": {
+    "genel": 0.0001,
+    "programming_syntax": 0.0002,
+    "software_principles": 5e-05
+  },
+  "rank": 16,
+  "alpha": 32,
+  "sft_batch": 8,
+  "sft_seed": 42,
+  "sft_epochs": 3,
+  "target_modules": [
+    "q_proj",
+    "v_proj"
+  ],
+  "aux_weight": 0.3,
+  "ce_weight": 0.25,
+  "opd_lr": 2.5e-06,
+  "opd_seeds": [
+    101,
+    202,
+    303
+  ],
+  "batch": 8,
+  "k": 8,
+  "opd_gamma": 1,
+  "optimizer": "AdamW",
+  "weight_decay": 0.0,
+  "clip_norm": 1.0,
+  "eval_batch": 8,
+  "max_new_tokens": 6,
+  "dtype": "torch.bfloat16",
+  "code": "17c06e4dbe1320fcbfdbf2e61081a586858999417ffcdffcc4916ab42b5855e6",
+  "teacher": "c4fbb8a36c2b5ee291a822f40695be7b5de0ad83cedc67fae8dfd26d127d84aa",
+  "train": "4c8a7a47e59de5d4fe11b12092a3b6278bb5cdba6b0a6dfcff87952b046368b9",
+  "test": "698ce350ee17065540315c2dd43e4afe7d54e6cf4a5cc982b3a78ef58ea9a087"
+}

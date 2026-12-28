@@ -1,0 +1,136 @@
+{
+  "model": "Qwen/Qwen2.5-1.5B-Instruct",
+  "revision": "989aa7980e4cf806f80c7fef2b1adb7bc71aa306",
+  "seed": 42,
+  "arms": [
+    {
+      "name": "Esit_42",
+      "method": "Esit",
+      "seed": 42,
+      "control": true,
+      "lr": 1e-05,
+      "gamma": 0,
+      "source": "LR1e-5_g0"
+    },
+    {
+      "name": "Guven_42",
+      "method": "Guven",
+      "seed": 42,
+      "control": true,
+      "lr": 5e-06,
+      "gamma": 1,
+      "source": "LR5e-6_g1"
+    },
+    {
+      "name": "Esit_101",
+      "method": "Esit",
+      "seed": 101,
+      "control": false,
+      "lr": 1e-05,
+      "gamma": 0,
+      "source": "LR1e-5_g0"
+    },
+    {
+      "name": "Guven_101",
+      "method": "Guven",
+      "seed": 101,
+      "control": false,
+      "lr": 5e-06,
+      "gamma": 1,
+      "source": "LR5e-6_g1"
+    },
+    {
+      "name": "Esit_202",
+      "method": "Esit",
+      "seed": 202,
+      "control": false,
+      "lr": 1e-05,
+      "gamma": 0,
+      "source": "LR1e-5_g0"
+    },
+    {
+      "name": "Guven_202",
+      "method": "Guven",
+      "seed": 202,
+      "control": false,
+      "lr": 5e-06,
+      "gamma": 1,
+      "source": "LR5e-6_g1"
+    },
+    {
+      "name": "Esit_303",
+      "method": "Esit",
+      "seed": 303,
+      "control": false,
+      "lr": 1e-05,
+      "gamma": 0,
+      "source": "LR1e-5_g0"
+    },
+    {
+      "name": "Guven_303",
+      "method": "Guven",
+      "seed": 303,
+      "control": false,
+      "lr": 5e-06,
+      "gamma": 1,
+      "source": "LR5e-6_g1"
+    }
+  ],
+  "main_seeds": [
+    101,
+    202,
+    303
+  ],
+  "primary_step": 125,
+  "secondary_step": 50,
+  "every": 25,
+  "batch": 8,
+  "samples": 8,
+  "temperature": 1,
+  "optimizer": "AdamW",
+  "weight_decay": 0,
+  "clip": 1,
+  "eval_batch": 8,
+  "max_new_tokens": 6,
+  "policy": "ABCD",
+  "supervision": "sampled reverse KL, no labels",
+  "confidence": "max(p_A,p_B,p_C,p_D)^gamma / batch mean of powers",
+  "student_init": "IP6 general epoch 2",
+  "source_hashes": {
+    "general": {
+      "adapter_config.json": "7b09bf4a278d4736b4b462be663a8a7fc27ea2a3b5f7d6461fffa5155ca7e997",
+      "adapter_model.safetensors": "6c7080023e50b27f1033379c5652c24677c0637bf3eb436c7e69314d38fcac56"
+    },
+    "programming_syntax": {
+      "adapter_config.json": "49022d23c0ead8a69ac21e2795bf07ea6e11fdc6f40e43038c0b2610719e6b4c",
+      "adapter_model.safetensors": "733dc3211d30284fb0d97095acfaef3d9a6c2114d537b3e8bd330752c41580ad"
+    },
+    "software_principles": {
+      "adapter_config.json": "49022d23c0ead8a69ac21e2795bf07ea6e11fdc6f40e43038c0b2610719e6b4c",
+      "adapter_model.safetensors": "a2aedb68604ac17ec065f4a8bce32852640d2fffb65f2014b09c213564327264"
+    }
+  },
+  "payload": "114d2f1dc75cb39e20ac871982c59c20fe9690b7c8e24f2333c64c181802d4dc",
+  "script": "fc6e496e52bb210927f3f731f66967a27100cba8c514f98af0bbcd8e16b985dd",
+  "torch": "2.14.1+cu130",
+  "transformers": "4.57.3",
+  "peft": "0.17.1",
+  "gpu": "NVIDIA L4",
+  "dtype": "torch.bfloat16",
+  "test_used": false,
+  "initial_hash": "ba9edb6f9dfb06d87ca4547241fa1a664d68fa45eeb7b3e370ccd97b2d7a14fd",
+  "teacher_hash": {
+    "programming_syntax": "722b9601a56c7b9a97b44255493b73cf7c07f0b7bb45f6f97e6c819ab9d318af",
+    "software_principles": "9b87287eb5e2e271b4c77fc6368b206bb749e1d014f64da13578cb7055b1916c"
+  },
+  "baseline_perf": {
+    "seconds": 10.428957488999998,
+    "peak_GiB": 3.2558774948120117,
+    "reserved_GiB": 3.716796875
+  },
+  "preflight": {
+    "seconds": 90.96781208600004,
+    "peak_GiB": 9.014445304870605,
+    "reserved_GiB": 9.66015625
+  }
+}

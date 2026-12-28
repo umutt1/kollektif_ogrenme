@@ -1,0 +1,40 @@
+{
+  "model": "Qwen/Qwen2.5-1.5B-Instruct",
+  "revision": "989aa7980e4cf806f80c7fef2b1adb7bc71aa306",
+  "seed": 42,
+  "lr": 2e-05,
+  "steps": 625,
+  "batch": 8,
+  "samples": 8,
+  "temperature": 1,
+  "optimizer": "AdamW",
+  "weight_decay": 0,
+  "clip": 1,
+  "eval_batch": 8,
+  "max_new_tokens": 6,
+  "policy": "ABCD",
+  "objective": "sampled reverse KL, on-policy",
+  "student_init": "IP6 general epoch 2",
+  "source_hashes": {
+    "general": {
+      "adapter_config.json": "7b09bf4a278d4736b4b462be663a8a7fc27ea2a3b5f7d6461fffa5155ca7e997",
+      "adapter_model.safetensors": "6c7080023e50b27f1033379c5652c24677c0637bf3eb436c7e69314d38fcac56"
+    },
+    "programming_syntax": {
+      "adapter_config.json": "49022d23c0ead8a69ac21e2795bf07ea6e11fdc6f40e43038c0b2610719e6b4c",
+      "adapter_model.safetensors": "733dc3211d30284fb0d97095acfaef3d9a6c2114d537b3e8bd330752c41580ad"
+    },
+    "software_principles": {
+      "adapter_config.json": "49022d23c0ead8a69ac21e2795bf07ea6e11fdc6f40e43038c0b2610719e6b4c",
+      "adapter_model.safetensors": "a2aedb68604ac17ec065f4a8bce32852640d2fffb65f2014b09c213564327264"
+    }
+  },
+  "payload": "114d2f1dc75cb39e20ac871982c59c20fe9690b7c8e24f2333c64c181802d4dc",
+  "script": "5c2ed94ec651b1cbdee5a37dd235a40e50a9e74f6f3e110b7981c4d1ef98571e",
+  "torch": "2.14.1+cu130",
+  "transformers": "4.57.3",
+  "peft": "0.17.1",
+  "gpu": "NVIDIA L4",
+  "dtype": "torch.bfloat16",
+  "test_used": false
+}

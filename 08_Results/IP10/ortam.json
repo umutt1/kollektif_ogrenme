@@ -1,0 +1,10 @@
+{
+  "gpu": "NVIDIA L4",
+  "torch": "2.14.1+cu130",
+  "peft": "0.17.1",
+  "transformers": "4.57.3",
+  "batch": 8,
+  "max_new_tokens": 6,
+  "dtype": "torch.bfloat16",
+  "script": "b50ea3535af739cafd2186fb8df5118c0c8260fe7de945e7973b1a137a60a252"
+}

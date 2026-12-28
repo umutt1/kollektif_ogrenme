@@ -1,0 +1,5 @@
+split,topic,n,A,B,C,D,max_prompt_tokens
+train,programming_syntax,2500,655,670,670,505,469
+train,software_principles,2500,635,660,666,539,481
+validation,programming_syntax,100,29,31,23,17,275
+validation,software_principles,100,18,29,30,23,335

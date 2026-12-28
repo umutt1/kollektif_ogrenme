@@ -1,0 +1,7 @@
+model,topic,n,base_pct,sft_pct,delta_pp,low95,high95,invalid_base_pct,invalid_sft_pct,abcd_base_pct,abcd_sft_pct,risk,signal
+Qwen2.5-0.5B-Instruct,programming_syntax,100,19.0,37.0,18.0,7.000000000000001,28.000000000000004,14.000000000000002,0.0,24.0,37.0,"üretim şansa yakın/altı, şık şansa yakın/altı, biçim sorunu",olumlu pilot sinyali
+Qwen2.5-0.5B-Instruct,software_principles,100,34.0,35.0,1.0,-10.0,12.0,10.0,0.0,38.0,35.0,biçim sorunu,biçim etkisini incele
+Qwen2.5-0.5B-Instruct,Genel,200,26.5,36.0,9.5,1.5,17.5,12.0,0.0,31.0,36.0,"üretim şansa yakın/altı, biçim sorunu",olumlu pilot sinyali
+Qwen2.5-1.5B-Instruct,programming_syntax,100,54.0,52.0,-2.0,-10.0,7.000000000000001,0.0,0.0,54.0,52.0,orta bant,belirsiz
+Qwen2.5-1.5B-Instruct,software_principles,100,53.0,59.0,6.0,-1.0,13.0,0.0,0.0,53.0,59.0,orta bant,belirsiz
+Qwen2.5-1.5B-Instruct,Genel,200,53.5,55.50000000000001,2.0,-3.5000000000000004,7.5,0.0,0.0,53.5,55.50000000000001,orta bant,belirsiz

@@ -1,0 +1,50 @@
+{
+  "programming_syntax": {
+    "ham": 6216,
+    "biçim": 394,
+    "tekrar": 264,
+    "uzun": 1,
+    "çelişki": 25,
+    "ayrılmış soruya benzer": 623,
+    "uygun": 4559,
+    "tekil_kalıp": 4543,
+    "eğitim": 2500,
+    "doğrulama": 100,
+    "final": 250
+  },
+  "software_principles": {
+    "ham": 2826,
+    "biçim": 55,
+    "tekrar": 470,
+    "uzun": 8,
+    "çelişki": 14,
+    "ayrılmış soruya benzer": 123,
+    "uygun": 1806,
+    "tekil_kalıp": 1800,
+    "eğitim": 1800,
+    "doğrulama": 100,
+    "final": 250
+  },
+  "api_frameworks": {
+    "ham": 701,
+    "biçim": 141,
+    "tekrar": 69,
+    "çelişki": 6,
+    "uygun": 485,
+    "tekil_kalıp": 485,
+    "eğitim": 420,
+    "doğrulama": 0,
+    "final": 0
+  },
+  "dbms_sql": {
+    "ham": 389,
+    "biçim": 40,
+    "tekrar": 41,
+    "uzun": 1,
+    "uygun": 307,
+    "tekil_kalıp": 307,
+    "eğitim": 280,
+    "doğrulama": 0,
+    "final": 0
+  }
+}

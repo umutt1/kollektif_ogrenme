@@ -1,0 +1,24 @@
+{
+  "hash": "c4fbb8a36c2b5ee291a822f40695be7b5de0ad83cedc67fae8dfd26d127d84aa",
+  "n": 2702,
+  "rounds": {
+    "1": {
+      "tried": 5000,
+      "candidate": 3076,
+      "total_kept": 2592
+    },
+    "2": {
+      "tried": 476,
+      "candidate": 113,
+      "total_kept": 2702
+    }
+  },
+  "topics": {
+    "software_principles": 1449,
+    "programming_syntax": 1253
+  },
+  "seconds": 3181.42441,
+  "peak_gib": 14.967,
+  "prompt": "Select the correct option. State the key rule or calculation in one or two short English sentences (at most 45 words). End with a separate line \"Answer: X\" where X is A, B, C or D. No text after that line.",
+  "revision": "a09a35458c702b33eeacc393d103063234e8bc28"
+}

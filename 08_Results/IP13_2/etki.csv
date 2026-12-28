@@ -1,0 +1,7 @@
+model,harf,hibrit,fark_puan,duzelen,bozulan,degisen_sik,mcnemar_exact_p
+genel,264,277,2.6,23,10,43,0.03508203336969018
+alan_uzmanlari,265,273,1.6,29,21,74,0.3222363203575469
+opd,263,260,-0.6,11,14,40,0.6900379657745361
+opd_ce,267,263,-0.8,13,17,44,0.584664711728692
+programming_syntax,260,261,0.2,16,15,51,1.0
+software_principles,245,259,2.8,39,25,82,0.10342187831608089

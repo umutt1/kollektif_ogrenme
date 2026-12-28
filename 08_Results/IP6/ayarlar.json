@@ -1,0 +1,31 @@
+{
+  "model": "Qwen/Qwen2.5-1.5B-Instruct",
+  "revision": "989aa7980e4cf806f80c7fef2b1adb7bc71aa306",
+  "seed": 42,
+  "epochs": 3,
+  "lr": 0.0001,
+  "optimizer": "AdamW",
+  "lora_r": 16,
+  "lora_alpha": 32,
+  "lora_dropout": 0,
+  "target_modules": [
+    "q_proj",
+    "v_proj"
+  ],
+  "weight_decay": 0,
+  "clip_norm": 1,
+  "micro_batch": 2,
+  "effective_batch": 8,
+  "eval_batch": 8,
+  "max_length": 512,
+  "max_new_tokens": 6,
+  "manifest_sha256": "4a5962c3e63ee929b2e8765b78f53013cbf1e950f5421de22e5ecd0ce5c75be1",
+  "embedded_sha256": "bb22d433c146be1011d5a4b1f0967be8b26a276371704ee696894734566da561",
+  "train": 5000,
+  "validation": 200,
+  "gpu": "NVIDIA L4",
+  "dtype": "torch.bfloat16",
+  "torch": "2.14.1+cu130",
+  "transformers": "4.57.3",
+  "peft": "0.17.1"
+}

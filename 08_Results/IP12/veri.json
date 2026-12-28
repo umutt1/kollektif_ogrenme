@@ -1,0 +1,32 @@
+{
+  "kaynak": {
+    "dataset": "Fsoft-AIC/CodeMMLU",
+    "revision": "f7c1221269df3609eb5c3023770126839e24e608",
+    "source_split": "test",
+    "sha256": {
+      "programming_syntax": "ceee643a6663effa6aff3758bec0a2c258e5896c926df70de713a34900a81c70",
+      "software_principles": "c033cf08c1ae9d6661fc33263888ace7e02bda748d412e1622d2fe1776f8c813",
+      "api_frameworks": "d06e58a4429fc6d8b14acbc70009a57c2bd466e9d81697d6dc27676928362abb",
+      "dbms_sql": "d467c85e924ff40a1ade447badfe1411cb05f9806db261ff569ee774fa62ccb8"
+    },
+    "seed": 42,
+    "model": "Qwen/Qwen2.5-1.5B-Instruct",
+    "model_revision": "989aa7980e4cf806f80c7fef2b1adb7bc71aa306",
+    "tokenizer_sha256": "c0382117ea329cdf097041132f6d735924b697924d6f6fc3945713e96ce87539",
+    "pilot_sha256": [
+      "c04cf4f83b70969ffde6d3bb078ef1c6b83cb4a823c18a344cfd24880f7fdccc",
+      "d2347e872f75a44ca55310c9b886b8a93eebec6180e01ac1b80a8002b676055c"
+    ],
+    "pilot_train_overlap": 1000,
+    "max_length": 512,
+    "reserve_tokens": 6,
+    "threshold": 87
+  },
+  "dagilim": {
+    "software_principles": 2500,
+    "programming_syntax": 2500
+  },
+  "dogrulama": 200,
+  "opd": 2000,
+  "test_tekrar": true
+}
