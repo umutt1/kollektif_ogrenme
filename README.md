@@ -8,6 +8,8 @@
 - [SFT Ensembles ve OPD sunumu (PDF)](Teslim/SFT_Ensembles_ve_OPD.pdf)
 - [Yapay Zeka Kullanım Analizi (PDF)](Teslim/Yapay_Zeka_Kullanim_Analizi.pdf)
 
+YZ Kullanım Raporu (297 sayfalık sohbet kaydı) yalnızca öğretim üyesine iletilen ZIP dosyasında yer alır. Kişisel yazışmalar herkese açık depoda paylaşılmamıştır.
+
 ## Colab ile çalıştırma
 
 1. Defteri indirip Google Colab'da açın. Yeni bir L4 veya A100 GPU oturumu seçin.
