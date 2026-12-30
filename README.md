@@ -2,6 +2,12 @@
 
 İki alan uzmanından genel bir öğrenciye bilgi aktarımını ve eğitim yanıtlarına kısa gerekçe eklemenin etkisini karşılaştırır. Ana deney [CodeMMLU_IP13_2_L4.ipynb](07_Final_Experiment/CodeMMLU_IP13_2_L4.ipynb) içindedir.
 
+## Teslim dosyaları
+
+- [Proje raporu (IEEE, PDF)](Teslim/Proje_Raporu_IEEE.pdf)
+- [SFT Ensembles ve OPD sunumu (PDF)](Teslim/SFT_Ensembles_ve_OPD.pdf)
+- [Yapay Zeka Kullanım Analizi (PDF)](Teslim/Yapay_Zeka_Kullanim_Analizi.pdf)
+
 ## Colab ile çalıştırma
 
 1. Defteri indirip Google Colab'da açın. Yeni bir L4 veya A100 GPU oturumu seçin.
